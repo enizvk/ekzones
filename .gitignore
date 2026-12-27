@@ -1,0 +1,11 @@
+
+# local notes and design work
+.claude/
+design/
+
+# never commit keys or local data
+.env*
+*.key
+*.pem
+*.p12
+*.db
