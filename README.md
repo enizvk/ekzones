@@ -25,14 +25,25 @@ See all features and demos on the [website](https://soft.eniz.eu/ekzones/).
 
 Needs macOS 14 or later, Apple Silicon or Intel.
 
-1. Download the `.dmg` from [Releases](https://github.com/enizvk/ekzones/releases/latest) and drag **ekzones** to **Applications**.
-2. The app is not notarized by Apple, so clear the quarantine flag once:
+ekZones is not notarized by Apple, so macOS blocks it the first time. It could not check the app.
 
-   ```bash
-   xattr -dr com.apple.quarantine /Applications/ekzones.app
-   ```
+1. Download the `.dmg` from [Releases](https://github.com/enizvk/ekzones/releases/latest) and open it.
+2. Double-click **Install ekzones.command**.
+   - macOS says it was not opened. Click **Done**.
+   - Open **System Settings > Privacy & Security**, scroll to **Security** and click **Open Anyway**. The button stays for about an hour.
+   - Click **Open Anyway** again if asked, then enter your Mac password.
+3. The installer copies ekZones to Applications and starts it.
+4. Allow **Accessibility** in **System Settings > Privacy & Security**. Moving other apps' windows needs it.
 
-3. Open it and allow **Accessibility** in **System Settings > Privacy & Security**.
+On macOS 14, right-click **Install ekzones.command** and choose **Open** instead.
+
+If it is still blocked, drag **ekzones** to **Applications**, run this once in Terminal, then open it:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/ekzones.app
+```
+
+[Step-by-step help](https://soft.eniz.eu/install/#ekzones-mac)
 
 ## Feedback and license
 
