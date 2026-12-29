@@ -84,5 +84,3 @@ If ekzones is useful to you, you can [sponsor its development](https://github.co
 ## License
 
 [Apache-2.0](LICENSE). Free to download and use.
-
-Copyright (c) 2026 Eniz Karadzha.
