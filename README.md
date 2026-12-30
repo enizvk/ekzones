@@ -49,4 +49,4 @@ xattr -dr com.apple.quarantine /Applications/ekzones.app
 
 Bug reports and ideas are welcome. This repository holds the releases and the update feed, not the source code. See [SECURITY.md](SECURITY.md) to report a security problem.
 
-[Apache-2.0](LICENSE).
+ekZones is free, but not open source. See the [license](LICENSE) and the [third-party notices](THIRD_PARTY_NOTICES.md).
