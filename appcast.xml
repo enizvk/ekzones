@@ -18,7 +18,7 @@ New code for forcing window focus and placing windows that cannot shrink<br/></d
       <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <pubDate>Wed, 30 Dec 2026 09:29:29 +0000</pubDate>
-      <enclosure url="https://github.com/enizvk/ekzones/releases/download/1.2/ekzones-1.2.dmg" sparkle:edSignature="QjhGSwRvTTjNDx1RTZZ9BaTJVvmP7woiyzE8bDA/seZvGlJURn10sNBgf6xQfIlrd0tasSbQh2Oa84lwrLYoCQ==" length="4617718" type="application/octet-stream" />
+      <enclosure url="https://github.com/enizvk/ekzones/releases/download/v1.2/ekzones-1.2.dmg" sparkle:edSignature="QjhGSwRvTTjNDx1RTZZ9BaTJVvmP7woiyzE8bDA/seZvGlJURn10sNBgf6xQfIlrd0tasSbQh2Oa84lwrLYoCQ==" length="4617718" type="application/octet-stream" />
     </item>
     <item>
       <title>Version 1.1</title>
